@@ -1,0 +1,51 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+button{
+    height: 100px;
+    width: 100px;
+    margin: 8px;
+    border-radius: 50px;
+    cursor: pointer;
+    
+}
+#red{
+    background-color: red;
+}
+#blue {
+    background-color: blue;
+}
+#green {
+    background-color: green;
+}
+#yellow {
+    background-color: yellow;
+}
+#purple {
+    background-color: purple;
+}
+#pink {
+    background-color:pink;
+}
+#violet {
+    background-color: violet;
+}
+#white {
+    background-color:white;
+}
+#orange {
+    background-color: orange;
+}
+#maroon {
+    background-color:maroon;
+}
+#brown{
+    background-color: brown;
+}
+
